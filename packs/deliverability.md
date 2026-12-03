@@ -22,12 +22,13 @@ Install in this order. Each assumes the ones above it have run at least once.
 | --- | --- | --- |
 | 1 | [`brand-context-builder`](../skills/brand-context-builder) | Interview once and write the shared context files that every other skill reads |
 | 2 | [`domain-health-precheck`](../skills/domain-health-precheck) | Check whether one sending domain is safe for cold outreach by reading its SPF, DKIM and DMARC records and its blacklist status |
-| 3 | [`domain-warmup-planner`](../skills/domain-warmup-planner) | Plan the warmup ramp for new sending domains and inboxes so real campaign volume starts on the date it is needed |
-| 4 | [`sending-capacity-planner`](../skills/sending-capacity-planner) | Work out how many contacts a set of sending accounts can actually reach per week, and how long a list will take to work through |
-| 5 | [`bounce-and-catchall-policy`](../skills/bounce-and-catchall-policy) | Decide what to do with catch all domains, role addresses and soft bounces before they cost you a domain |
-| 6 | [`unsubscribe-compliance-check`](../skills/unsubscribe-compliance-check) | Check that outbound campaigns carry a working unsubscribe path and that opt outs land somewhere that actually stops the next send |
-| 7 | [`outbound-stack-fingerprint`](../skills/outbound-stack-fingerprint) | Detect whether a company runs cold outbound, which tools it sends with, and how many sending domains it operates |
-| 8 | [`mamba-gtm-router`](../skills/mamba-gtm-router) | Route a plain language go to market request to the right skill, and name the ones that would help but are not installed |
+| 3 | [`domain-inventory-dashboard`](../skills/domain-inventory-dashboard) | Build a domain inventory page that tags every sending domain by brand, purpose and status and shows its health in one table |
+| 4 | [`domain-warmup-planner`](../skills/domain-warmup-planner) | Plan the warmup ramp for new sending domains and inboxes so real campaign volume starts on the date it is needed |
+| 5 | [`sending-capacity-planner`](../skills/sending-capacity-planner) | Work out how many contacts a set of sending accounts can actually reach per week, and how long a list will take to work through |
+| 6 | [`bounce-and-catchall-policy`](../skills/bounce-and-catchall-policy) | Decide what to do with catch all domains, role addresses and soft bounces before they cost you a domain |
+| 7 | [`unsubscribe-compliance-check`](../skills/unsubscribe-compliance-check) | Check that outbound campaigns carry a working unsubscribe path and that opt outs land somewhere that actually stops the next send |
+| 8 | [`outbound-stack-fingerprint`](../skills/outbound-stack-fingerprint) | Detect whether a company runs cold outbound, which tools it sends with, and how many sending domains it operates |
+| 9 | [`mamba-gtm-router`](../skills/mamba-gtm-router) | Route a plain language go to market request to the right skill, and name the ones that would help but are not installed |
 
 Every free skill sits on a 30 day review cycle. Fixes and improvements ship as repo updates.
 

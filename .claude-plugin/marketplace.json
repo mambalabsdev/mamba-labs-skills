@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "mamba-labs-skills",
-      "description": "Free Mamba Labs agent skills for signal based GTM: ICP, outbound copy, deliverability, Clay, CRM, LinkedIn, SEO and agency operations. 71 skills, each with an output check and an approval stop before any send or write.",
+      "description": "Free Mamba Labs agent skills for signal based GTM: ICP, outbound copy, deliverability, Clay, CRM, LinkedIn, SEO and agency operations. 72 skills, each with an output check and an approval stop before any send or write.",
       "source": "./",
       "strict": false,
       "version": "2.1.0",
@@ -57,6 +57,7 @@
         "./skills/customer-research-interview",
         "./skills/directory-submission-plan",
         "./skills/domain-health-precheck",
+        "./skills/domain-inventory-dashboard",
         "./skills/domain-warmup-planner",
         "./skills/email-waterfall-on-your-keys",
         "./skills/event-presence-prospecting",
@@ -677,6 +678,27 @@
           "required": true
         }
       }
+    },
+    {
+      "name": "domain-inventory-dashboard",
+      "description": "Build a domain inventory page that tags every sending domain by brand, purpose and status and shows its health in one table. Use when someone runs many sending domains across brands or clients and needs to track, tag or inventory them, or wants a domains page added to an existing dashboard. Asks for your setup and tools first, then builds a Google Sheet, a team app or an agency view with inboxes, spam rate, blocklists, SPF, DKIM, DMARC and renewals per domain.",
+      "source": "./",
+      "strict": false,
+      "version": "2.1.0",
+      "category": "deliverability",
+      "keywords": [
+        "deliverability",
+        "domain inventory",
+        "track my sending domains",
+        "tag domains by brand",
+        "which domains are resting",
+        "build a domains dashboard",
+        "too many cold email domains",
+        "domains page for our dashboard"
+      ],
+      "skills": [
+        "./skills/domain-inventory-dashboard"
+      ]
     },
     {
       "name": "domain-warmup-planner",

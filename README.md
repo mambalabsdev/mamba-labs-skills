@@ -4,7 +4,7 @@
 
 Free skills that teach AI agents to run signal based go to market work. Built from production campaigns and wired to live data, not prompt text.
 
-**71 free skills, 12 families, 10 packs.**
+**72 free skills, 12 families, 10 packs.**
 
 ## Install
 
@@ -123,6 +123,14 @@ Every free skill sits on a 30 day review cycle. Fixes and improvements ship as r
 - [`sequencer-campaign-config`](skills/sequencer-campaign-config): Configure a sending platform campaign correctly the first time: schedule, tracking, limits, timezone and the fields that silently reset. Needs an Apify token (usage billed to your Apify account); Node.js 18+; Instantly v2 or Smartlead API key.
 - [`subject-line-lab`](skills/subject-line-lab): Generate and screen cold email subject lines against truncation, spam triggers and the preview text they create. Needs no account, key or paid service: it works from the files, exports and answers you give it.
 
+### Deliverability
+
+- [`bounce-and-catchall-policy`](skills/bounce-and-catchall-policy): Decide what to do with catch all domains, role addresses and soft bounces before they cost you a domain. Needs no account, key or paid service: it works from the files, exports and answers you give it.
+- [`domain-health-precheck`](skills/domain-health-precheck): Check whether one sending domain is safe for cold outreach by reading its SPF, DKIM and DMARC records and its blacklist status. Needs an Apify token (usage billed to your Apify account); Node.js 18+. Optional: DNS access at your registrar, to apply the fixes.
+- [`domain-inventory-dashboard`](skills/domain-inventory-dashboard): Build a domain inventory page that tags every sending domain by brand, purpose and status and shows its health in one table. Needs Python 3; a place to run the page: a Supabase project with Node.js 18 or newer, another stack you pick, or a Google account for the Sheet version. Optional: API access to the sending tools you use (Instantly, Smartlead, Apollo, Lemlist or others); DNS access at your registrar, to apply the fixes.
+- [`domain-warmup-planner`](skills/domain-warmup-planner): Plan the warmup ramp for new sending domains and inboxes so real campaign volume starts on the date it is needed. Needs no account, key or paid service: it works from the files, exports and answers you give it.
+- [`unsubscribe-compliance-check`](skills/unsubscribe-compliance-check): Check that outbound campaigns carry a working unsubscribe path and that opt outs land somewhere that actually stops the next send. Needs access to your sending platform (Instantly, Smartlead or similar); seed inboxes at Gmail, Microsoft and Yahoo that you control, or an inbox placement test service.
+
 ### Sales enablement
 
 - [`creator-shortlist`](skills/creator-shortlist): Build a shortlist of creators for a brand partnership or sponsorship, judged on audience fit, recent activity and a way to reach them, not follower count alone. Needs no account, key or paid service: it works from the files, exports and answers you give it.
@@ -130,13 +138,6 @@ Every free skill sits on a 30 day review cycle. Fixes and improvements ship as r
 - [`objection-handling-library`](skills/objection-handling-library): Build an objection library from the replies you actually received, with a tested response per objection. Needs no account, key or paid service: it works from the files, exports and answers you give it.
 - [`positioning-statement`](skills/positioning-statement): Write a positioning statement that names the real alternative and survives contact with a sales call. Needs no account, key or paid service: it works from the files, exports and answers you give it.
 - [`sales-one-pager`](skills/sales-one-pager): Write the one page document a prospect forwards internally to the person who has to approve. Needs no account, key or paid service: it works from the files, exports and answers you give it.
-
-### Deliverability
-
-- [`bounce-and-catchall-policy`](skills/bounce-and-catchall-policy): Decide what to do with catch all domains, role addresses and soft bounces before they cost you a domain. Needs no account, key or paid service: it works from the files, exports and answers you give it.
-- [`domain-health-precheck`](skills/domain-health-precheck): Check whether one sending domain is safe for cold outreach by reading its SPF, DKIM and DMARC records and its blacklist status. Needs an Apify token (usage billed to your Apify account); Node.js 18+. Optional: DNS access at your registrar, to apply the fixes.
-- [`domain-warmup-planner`](skills/domain-warmup-planner): Plan the warmup ramp for new sending domains and inboxes so real campaign volume starts on the date it is needed. Needs no account, key or paid service: it works from the files, exports and answers you give it.
-- [`unsubscribe-compliance-check`](skills/unsubscribe-compliance-check): Check that outbound campaigns carry a working unsubscribe path and that opt outs land somewhere that actually stops the next send. Needs access to your sending platform (Instantly, Smartlead or similar); seed inboxes at Gmail, Microsoft and Yahoo that you control, or an inbox placement test service.
 
 ### Small business operations
 
@@ -171,7 +172,7 @@ download skills that finish it. Everything is free.
 | [The Cold Email System](packs/cold-email-system.md) | 12 | 8 | Everything between a list and a reply, in the order it has to happen. |
 | [The Clay Operator](packs/clay-operator.md) | 15 | 5 | Build tables that produce rows you can send to, at a cost you decided in advance. |
 | [Signal Based Selling](packs/signal-based-selling.md) | 14 | 13 | Reach accounts at the moment something changed, with a message about the change. |
-| [The Deliverability Pack](packs/deliverability.md) | 8 | 3 | Get the mail delivered, and know why when it is not. |
+| [The Deliverability Pack](packs/deliverability.md) | 9 | 3 | Get the mail delivered, and know why when it is not. |
 | [LinkedIn Authority](packs/linkedin-authority.md) | 6 | 2 | Post, comment and connect in a way that makes the outbound land. |
 | [The SEO And Content Engine](packs/seo-content-engine.md) | 8 | 3 | Pages and posts that exist because there is something on them worth reading. |
 | [CRM Operations](packs/crm-operations-pack.md) | 4 | 7 | Make the pipeline report mean something, then keep it that way. |
